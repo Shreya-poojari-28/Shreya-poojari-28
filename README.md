@@ -1,6 +1,6 @@
 # Hi, I'm Shreya Poojari 👋
 
-**MERN Stack Developer** at Imcrinox Technologies · Bengaluru
+**MERN Stack Developer** · Bengaluru
 
 I build fast, responsive web apps end to end, from React interfaces to Node.js and Express APIs backed by MongoDB.
 
